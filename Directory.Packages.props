@@ -11,6 +11,6 @@
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
     <PackageVersion Include="coverlet.MTP" Version="10.1.1" />
     <!-- Maintain a fixed Pkcs version compatible with EF Core 10.0.15 (GHSA-846f-f764-76mx). -->
-    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
   </ItemGroup>
 </Project>
