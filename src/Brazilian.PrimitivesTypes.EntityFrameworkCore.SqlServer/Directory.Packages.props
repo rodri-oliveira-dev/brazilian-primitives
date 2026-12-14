@@ -3,6 +3,6 @@
 
   <ItemGroup>
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.16" />
   </ItemGroup>
 </Project>
